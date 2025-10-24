@@ -1,0 +1,38 @@
+js topics
+
+1 basics
+variables,loops,conditions,data types
+
+
+2 functions
+arrow functions, return statement
+
+
+3 array
+map,filter,reduce,forEach
+
+
+4 objects
+object literals,how to use objects
+
+
+5 ES6 + features
+let,const,arrow functions,array destructring
+
+
+6 asynchronous javascript
+promises,fetch,async,await
+
+
+Video note 2
+
+1 module export and import (default and named)
+
+2 dom vs vertual dom
+
+3 jsx
+
+
+
+
+continue from ---> 01:06:20

@@ -1,0 +1,32 @@
+(1) what is vite ?
+Vite (pronounced “veet”) is a modern build tool and development server for web projects. It was created to make frontend development faster and more efficient than traditional bundlers like Webpack.
+
+Here’s what makes Vite special:
+
+Instant Server Start
+
+Vite starts a development server very quickly. It doesn’t bundle your entire app at startup; it serves your code on-demand using native ES modules.
+
+Lightning-Fast Hot Module Replacement (HMR)
+
+When you edit a file, only that file is updated in the browser instantly, so you see changes almost immediately.
+
+Optimized Build
+
+For production, Vite bundles your code using Rollup, which outputs highly optimized files.
+
+Supports Modern JS and Frameworks
+
+Works with React, Vue, Svelte, and more. It also supports modern JS features like ES modules, TypeScript, and JSX out of the box.
+
+Plugin Ecosystem
+
+Vite has plugins for extra functionality: e.g., adding PWA support, CSS preprocessors, and more.
+
+Why use Vite instead of CRA (Create React App)?
+
+CRA does a lot of bundling upfront, so it’s slower for large projects.
+
+Vite is much faster for starting dev servers and hot-reloading changes.
+
+Vite produces smaller, more optimized builds for production.
